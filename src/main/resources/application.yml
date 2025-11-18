@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: BoorkMarkerDemo
+  profiles:
+    active: mysql
